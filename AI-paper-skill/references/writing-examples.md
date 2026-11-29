@@ -119,6 +119,46 @@ or an explicitly valid proof principle. Moving B earlier in the paper does not
 repair the reasoning. Check scoped assumptions, induction, and assumption
 discharge before classifying a dependency as unjustified.
 
+## 5. State results first; cite the literature rather than narrating it
+
+### Input
+
+Author A describes the situation by saying that nothing was known for a
+certain class of fourfolds. Author B writes that the general problem is open.
+Author C proved stable irrationality for very general members of the family.
+Authors D and E proved irrationality for every smooth member of two
+lower-dimensional families.
+
+### Revised manuscript
+
+Assume the relevant sources have been checked and support exactly these claims.
+Using illustrative citation keys, write:
+
+```latex
+Every smooth cubic or quartic threefold over $\mathbb C$ is irrational
+\cite{D,E}. A very general smooth quartic fourfold is stably irrational
+\cite{C}. The question of irrationality for every smooth quartic fourfold
+is distinct.
+```
+
+The last sentence distinguishes the quantifiers and properties; it does not
+claim that the question remains open today. Check the current literature before
+describing an open problem or claiming novelty. If a newer theorem supersedes
+the cited result, update the mathematical account and citations accordingly.
+
+### Author review note and audit
+
+- Organize the literature by mathematical results (here, dimension and
+  quantifier), not by a succession of authors' remarks.
+- Replace quotations and redundant attribution with the mathematical
+  statement and its supporting citation. Keep exact hypotheses and distinguish
+  irrationality from stable irrationality.
+- Retain names or historical context when they identify a theorem or conjecture,
+  establish relevant priority, or explain a genuinely different method.
+- This is a qualitative exposition improvement, not a measured change in the
+  seven metrics. Do not count the removal of authors' names as a citation repair
+  or the removal of quotations as proof-gap closure.
+
 ## Useful explanations are not automatic defects
 
 - Keep an explanation of what a difficult definition measures when its formula
